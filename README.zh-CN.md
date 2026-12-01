@@ -8,6 +8,17 @@
 
 > 这是《鬼灭之刃》的非商业同人项目，和原作者、版权方没有任何关系。详见文末“版权与声明”。
 
+## 界面截图
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/human.png" alt="人类时期：左边是聊天，右边是穿粉色和服、盘着发髻、微笑着的祢豆子"><br><sub><b>人类时期</b></sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/demon.png" alt="鬼时期：同样的聊天界面，祢豆子长发、戴着竹筒，用动作和简短的声音回应"><br><sub><b>鬼时期</b></sub></td>
+  </tr>
+</table>
+
+<sub>截图来自本地测试环境，对话是示例。人设在“设置”里切换。</sub>
+
 ## 能做什么
 
 - **聊天和帮忙**：支持 Markdown、代码和表格；能上传图片和文档（PDF、Word、Excel、PowerPoint、TXT、CSV 等）；有深度思考开关；用 Responses 中转站时可以联网搜索。

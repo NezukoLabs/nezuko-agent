@@ -10,6 +10,17 @@ The backend is a local Node service built on [Pi Agent Core](https://www.npmjs.c
 >
 > This is a non-commercial fan project based on *Demon Slayer: Kimetsu no Yaiba*, with no connection to the original author or the rights holders. See [Copyright and notices](#copyright-and-notices) at the end.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/human.png" alt="Human persona: the chat on the left, and on the right Nezuko in a pink kimono with her hair tied up, smiling"><br><sub><b>Human Nezuko</b> (人类时期)</sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/demon.png" alt="Demon persona: the same chat, with Nezuko's long hair and the bamboo muzzle; she answers with actions and short sounds"><br><sub><b>Demon Nezuko</b> (鬼时期)</sub></td>
+  </tr>
+</table>
+
+<sub>Taken in a local test run; the conversation is a sample. Switch personas in Settings (设置).</sub>
+
 ## What it does
 
 - **Chat and help**: replies with Markdown, code and tables; upload images and documents (PDF, Word, Excel, PowerPoint, TXT, CSV and more); a deep-thinking switch; web search when you use a Responses relay.
