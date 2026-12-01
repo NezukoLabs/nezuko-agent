@@ -1,0 +1,36 @@
+# This repository tracks the app and its reproducible package inputs only.
+/work/*
+!/work/nezuko/
+!/work/package.cjs
+!/work/package-backend.cjs
+/outputs/*
+!/outputs/使用说明.txt
+!/outputs/插画提示词.txt
+!/outputs/架构与迁移说明.md
+!/outputs/双界面使用与实现说明.md
+!/outputs/后台生成与会话切换说明.md
+!/outputs/联网搜索使用与实现说明.md
+
+# Local credentials, conversation history, runtime state, dependencies, logs.
+**/config.env
+**/.env*
+**/data/
+**/.runtime/
+**/node_modules/
+**/test/tmp/
+**/test/test-work/
+**/coverage/
+*.sqlite*
+*.db*
+*.log
+
+# Generated from tracked source by work/package.cjs.
+/work/nezuko/dist/standalone.html
+/work/nezuko/dist/markdown-ui.js
+/work/nezuko/.openai/
+
+# Editor and OS files.
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp

@@ -1,0 +1,19 @@
+Generated using built-in imagegen.
+Original portrait:
+Use case: stylized-concept.
+Asset type: one transparent PNG character portrait for a premium midnight-themed agent web UI.
+Primary request: Create one original beautiful premium anime illustration of Nezuko Kamado from Demon Slayer, recognizable and faithful to her design: pink geometric hemp-leaf patterned kimono, dark haori sleeves, long flowing black hair with reddish orange ends, small pink hair ribbon, green bamboo muzzle, large expressive pink eyes, warm soft innocent friendly expression.
+Scene/backdrop: genuinely transparent background with actual alpha channel. Single isolated continuous character silhouette; no backdrop or scene.
+Style/medium: refined high quality visual-novel character art, precise expressive linework, detailed polished cel shading, soft pink rim light, cohesive dark plum/pink/green palette designed to look beautiful over a midnight UI.
+Composition/framing: portrait canvas 1024x1536. Centered waist-up to upper-thigh crop filling the image. Head upright perfectly straight, face directly front-facing, both eyes horizontally aligned and completely visible, pupils approximately centered looking directly toward viewer. Face relatively large, approximately 40 percent of image width. Eye geometry matters because a WebGL effect will animate the eye pixels. No hair over either eye. Graceful flowing hair framing face and sleeves, hands gently together at waist, relaxed poised posture. Top of head and side hair fully inside the canvas with slight transparent margin; the lower kimono naturally cropped by bottom of canvas.
+Constraints: exactly one character. Modest faithful costume, no text, no UI, no watermark, no background scene, no floating petals, no detached decoration, no disconnected bits, no checkerboard baked into the image. Preserve crisp alpha at fine hair edges. Actual transparency is essential.
+
+Closed-eyes expression edit (only eye regions used in the live animation):
+Use case: precise-object-edit
+Asset type: matched alternate expression texture for animation compositing.
+Input image 1 is the edit target, not merely a style reference.
+Primary request: edit ONLY the character's two eyes so both are fully, gently closed in a happy relaxed expression while being petted. Use graceful, fine anime eyelash arcs arching gently upward like smiling happy closed eyes. No visible pupils, irises, sclera, or open-eye area. Maintain natural fine lashes.
+Critical pixel alignment: keep the EXACT 1024 x 1536 pixel canvas, original camera framing, character scale, head tilt, character position, and face placement. Existing eye center positions are approximately viewer-left (435,351), viewer-right (589,330). Closed eyelid arcs must remain centered at these respective coordinates, preserving original eye width and slant. Replace the open-eye interiors with matching uninterrupted original skin tone. Do not enlarge or shrink the head. Do not move the eyebrows at all.
+Preserve every other part of the original: skin tones, nose, eyebrows, face silhouette, lighting, hair strands, ribbons, bamboo muzzle, clothing, hands, body, original background, and original alpha transparency wherever present. Transparent pixels must stay genuinely transparent; do not bake a checkerboard into the image. The delivered image must remain a precisely aligned full-frame alternate of the original suitable for crossfading masked eye regions.
+Avoid: tears, teardrops, sweat drops, extra blush, hearts, symbols, new objects, changed costume, changed framing, movement or redrawing outside the eye interiors. One edited image only.
+

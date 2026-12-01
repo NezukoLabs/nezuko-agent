@@ -1,0 +1,2 @@
+# Vendored pdf.js CMap files are binary; keep Git from converting their line endings.
+*.bcmap binary

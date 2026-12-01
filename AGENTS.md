@@ -1,0 +1,10 @@
+# Nezuko Agent development workflow
+
+- Check `git status` before changing code. Keep each independent, verified change in a clear commit; do not include another task's unfinished work.
+- Keep `work/nezuko/` as the application source, `work/package.cjs` and `work/package-backend.cjs` as the package entry points, and the tracked `outputs/*.md`/`outputs/*.txt` files as package documentation. Generated HTML, bundles, and desktop packages can be rebuilt from these inputs.
+- From `work/nezuko/backend`, run `npm ci` and `npm test`; from the repository root, run `node work/package.cjs`. When a change touches the page or the character, also run `npm run acceptance` from `work/nezuko/backend` (headless browser suites, about 5 minutes). After committing validated source, run `node work/package-backend.cjs` from a clean tracked worktree. The generated desktop `release.json` must name that commit and the HTML SHA-256.
+- Review staged filenames and scan staged content for credentials and private chat before committing. Never commit `config.env`, `data/`, `.runtime/`, SQLite databases or WAL/SHM files, `node_modules/`, logs, or test temporary data. Do not rewrite existing Git history to hide a problem without user direction.
+- Record the Git commit for each desktop release; a local tag may identify a release. Prefer rebuilding a selected commit to recover code. Do not keep dated copies of the whole source tree as version control.
+- Git protects code history, not runtime data. Back up SQLite databases consistently before a migration or deployment that needs protection, and preserve configuration and runtime data when replacing desktop code.
+- Do not push or create a remote repository unless the user explicitly asks.
+- Since 2026-09-23 this repository contains only the Nezuko Agent. The 手办工坊 (ai-figure) frontend was split into a separate product, 手办Agent, at `%USERPROFILE%\Documents\ai-figure\agent`; the two products share no code and are maintained independently. The pre-split baseline is commit c0709677 (tag `split-baseline-20260923`).

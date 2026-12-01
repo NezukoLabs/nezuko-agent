@@ -1,0 +1,17 @@
+.web-tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;min-width:0}
+.web-search-toggle{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--web-line,#b989a240);border-radius:999px;background:var(--web-panel,#291d2b);color:var(--web-text,#c4a6ba);font:inherit;font-size:12px;line-height:1.4;cursor:pointer;white-space:nowrap}
+.web-search-toggle svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round}
+.web-search-toggle[aria-pressed=true]{background:var(--web-active,#e9a5bc22);border-color:var(--web-accent,#e9a5bc);color:var(--web-accent,#efbed3)}
+.web-search-toggle:focus-visible{outline:2px solid var(--web-accent,#e9a5bc);outline-offset:3px}
+.web-search-panel{max-width:100%;width:100%;margin-top:10px;border:1px solid var(--web-line,#c793ae33);border-radius:12px;background:var(--web-panel,#201924b8);color:var(--web-text,#cbb2c3);font-size:12px;line-height:1.75}
+.web-search-panel summary{cursor:pointer;padding:9px 12px;font-size:12px;line-height:1.7;color:var(--web-accent,#e0b3ca);overflow-wrap:anywhere}
+.web-search-panel[data-status=failed] summary,.web-search-panel[data-status=answer_incomplete] summary{color:var(--web-error,#f0b6b3)}
+.web-search-detail{padding:0 13px 12px;overflow-wrap:anywhere;text-align:left}
+.web-search-detail p{font-size:12px;line-height:1.75;margin:7px 0}
+.web-search-error{color:var(--web-error,#f0b6b3)}
+.web-search-note{opacity:.8}.web-sources{margin:8px 0;padding-left:22px;display:grid;gap:10px}
+.web-source-link,.web-citation{color:var(--web-accent,#edb7d0);text-decoration:underline;text-underline-offset:3px}
+.web-citation{font-size:.78em;vertical-align:super;white-space:nowrap;margin:0 2px;line-height:0}
+.web-source-url{display:block;font-size:11px;line-height:1.6;opacity:.72;overflow-wrap:anywhere}
+.web-search-queries{white-space:pre-wrap}
+@media(max-width:420px){.web-search-toggle{padding:5px 8px;font-size:11px}.web-tools{gap:5px}.web-search-panel summary{padding:8px 10px}.web-search-detail{padding:0 10px 10px}}
